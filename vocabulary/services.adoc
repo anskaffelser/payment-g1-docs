@@ -17,10 +17,10 @@ The Norwegian national register of legal entities. Each entity is identified by 
 
 _English: Electronic receiver address register_
 
-Used in conjunction with capability lookup OpenPEPPOL. This is the Norwegian version of link:#tech-smp[SMP].
+Used in conjunction with capability lookup OpenPeppol. This is the Norwegian version of link:#tech-smp[SMP].
 
 Links:
-link::https://vefa.difi.no/peppol/tools/elma-production/[VEFA]
+link:https://docs.digdir.no/docs/ELMA/elma_elma[ELMA]
 
 
 == Public key Services

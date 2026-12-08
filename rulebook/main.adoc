@@ -1,7 +1,7 @@
 = Rulebook
-Bits AS
-v1.1.0
-:description: Enhanced Peppol eDelivery as communication infrastructure for financial messages in ISO 20022
+Bits AS and The Norwegian Agency for Public and Financial Management (DFØ)
+v1.1.1
+:description: Peppol Payment as communication infrastructure for financial messages in ISO 20022
 :doctype: book
 :icons: font
 :toc: left
@@ -27,59 +27,59 @@ v1.1.0
 | Reason
 | Author
 
-| 14.02.2017
+| 2017-02-14
 | 0.2
 | Initial draft. Outline of content and draft text for sections 2,3 and 4.
 | Jostein Frømyr
 
-| 23.02.2017
+| 2017-02-23
 | 0.3
 | Updates to sections 2 and 3 following comments received during the project team meeting on February 17.
 | Jostein Frømyr
 
-| 01.03.2017
+| 2017-03-01
 | 0.4
 | Updates to 3.1. Updates and new text added to section 4. New text added for section 5.
 | Jostein Frømyr
 
-| 08.03.2017
+| 2017-03-08
 | 0.5
 | Updates following comments received during the project team meeting on March 3. +
 Additional text for sections
 | Jostein Frømyr
 
-| 16.03.2017
+| 2017-03-16
 | 0.6
 | Updates following comments received during the project team meeting on March 10.
 | Jostein Frømyr
 
-| 03.04.2017
+| 2017-04-03
 | 0.7
 | Restructured and updated content based on comments received. Added new section 10.
 | Jostein Frømyr
 
-| 19.04.2017
+| 2017-04-19
 | 0.8
 | Updates following comments received during the project team meeting on April 7.
 | Jostein Frømyr
 
-| 16.05.2017
+| 2017-05-16
 | 0.9
 | Updates following comments received during and in between project team meetings.
 | Jostein Frømyr
 
-| 07.06.2017
+| 2017-06-07
 | 0.91
 | Updates following comments received during project team meeting on June 2.
 Final version approved by Bits as basis for PoC.
 | Jostein Frømyr
 
-| 25.10.2017
+| 2017-10-25
 | 0.92
 | Updated based on comments from PoC. Besides some minor editorial corrections, the following issues has been addressed in this version: 7, 8, 17, 20, 22, 23, 24 and 31.
 | Jostein Frømyr
 
-| 22.11.2017
+| 2017-11-22
 | 0.93
 a| Updated based on comments from PoC. Besides some minor editorial corrections, the following issues has been addressed in this version:
 
@@ -89,12 +89,12 @@ a| Updated based on comments from PoC. Besides some minor editorial corrections,
 *	Updated list of terms and abreviations
 | Jostein Frømyr
 
-| 05.01.2018
+| 2018-01-05
 | 0.94
 | Not distributed
 | Jostein Frømyr
 
-| 09.05.2018
+| 2018-05-09
 | 0.95
 a| Updated based on comments from PoC and work related to onboarding. Besides some minor editorial corrections, the following issues has been addressed in this version:
 
@@ -107,12 +107,12 @@ a| Updated based on comments from PoC and work related to onboarding. Besides so
 * Updates to reflect recent agreements related to the Peppol Agreement Framework (section 9.3)
 | Jostein Frømyr
 
-| 29.09.2018
+| 2018-09-29
 | 1.0.0
 | Bi-weekly collaboration meeting decides to elevate version 0.95 to version 1.0.0.
 |
 
-| 15.02.2021
+| 2021-02-15
 | 1.0.1
 a| Updates related to CertPub:
 
@@ -143,7 +143,7 @@ Additional changes based on review are documented as a link:attachments/review-2
 | Erlend Klakegg Bergheim +
 Lars Fixdal
 
-| 02.04.2025
+| 2025-04-02
 | 1.1.0
 a| The following updates have been made in connection with the removal of SBDH validation:
 
@@ -155,6 +155,22 @@ a| The following updates have been made in connection with the removal of SBDH v
 * Terminology updates, and clarification of terms for improved readability and consistency.
 
 | Bent Atle Bjørtomt
+
+| 2027-05-18
+| 1.1.1
+a| Patch version with editorial changes and clarifications. No requirements changed.
+
+* "Enhanced Peppol eDelivery network" replaced by "Peppol Payment" throughout.
+* DFØ added as author.
+* Dates in the change history changed to ISO 8601 format (YYYY-MM-DD).
+* Background and vision rewritten to reflect current status and DFØ's role as Peppol Authority.
+* Definitions of "shall/should/may" and "comply/conform" written out.
+* "PPID" replaced by "Participant identifier"; term added to terms and abbreviations.
+* Chapter on security, validation, packaging, addressing, metadata and audit trail restructured, with an overview table.
+* Description of Peppol eDelivery vs. Peppol Payment rewritten; new layered architecture figure.
+* Updated references and links; corrected spelling and typos.
+
+| Siw M. Meckelborg
 |===
 
 
@@ -214,7 +230,7 @@ https://docs.peppol.eu/edelivery/smp/ICTTransport-SMP_Service_Specification-110.
 
 | [11] [[ref-11]]
 | OpenPeppol SBDH
-Peppol-EDN-Business-Message-Envelope-1.2-2019-02-01.pdf +
+Peppol-EDN-Business-Message-Envelope +
 https://docs.peppol.eu/edelivery/envelope/Peppol-EDN-Business-Message-Envelope-2.0.1-2023-08-17.pdf
 | OpenPeppol
 
@@ -222,7 +238,7 @@ https://docs.peppol.eu/edelivery/envelope/Peppol-EDN-Business-Message-Envelope-2
 
 | [12] [[ref-12]]
 | Implementation guidelines for ISO 20022-based financial messages +
-https://www.bits-standards.org (Login required)
+https://www.bits-standards.org (Registration and login required (no cost))
 | Bits
 
 | [13] [[ref-13]]
@@ -240,19 +256,19 @@ https://www.iso20022.org/payments_messages.page
 Available on request post@bits.no
 | Bits
 
-3+h| Source specifications related to Enhanced Peppol eDelivery
+3+h| Source specifications related to Peppol Payment
 
 | [16] [[ref-16]]
-| Service level requirements for providers of Peppol Access Points services in the Enhanced Peppol eDelivery network +
+| Service level requirements for providers of Peppol Access Points services in Peppol Payment +
 https://anskaffelser.dev/payment/g1/docs/current/requirements-ap/
 | DFØ
 
 | [17] [[ref-17]]
-| Specification of ASiC-E used in the Enhanced Peppol eDelivery network
+| Specification of ASiC-E used in Peppol Payment
 | eSENS
 
 | [18] [[ref-18]]
-| Specification of REM evidence used in the Enhanced Peppol eDelivery network
+| Specification of REM evidence used in Peppol Payment
 | eSENS
 
 | [19] [[ref-19]]
@@ -268,7 +284,7 @@ https://anskaffelser.dev/payment/g1/docs/current/processes/#_document_types
 | DFØ
 
 | [21] [[ref-21]]
-| Specification of the Metadata document used in the Enhanced Peppol eDelivery network +
+| Specification of the Metadata document used in Peppol Payment +
 https://github.com/anskaffelser/payment-g1-package/blob/master/steps/step_2.adoc
 | DFØ
 
@@ -301,11 +317,11 @@ AP:: Peppol access point. +
 A component providing access to the Peppol eDelivery network.
 ASiC-E:: Associated Signature Containers – extended
 Business transaction:: The logical business content being exchanged between two business partners. Represented in an ISO 20022-based financial message.
-CEF:: Connecting European Facility
+CEF:: Connecting Europe Facility
 CGI MP:: Common Global Implementation – Market Practice
 DSI:: Digital Service Infrastructure
 DNS:: Domain Name System
-ELMA:: Elektronisk motakteradresseregister +
+ELMA:: Elektronisk mottakeradresseregister +
 The Peppol SMP service used in the Norwegian market
 ERP:: Enterprise Resource Planning
 ETSI:: European Telecommunications Standards Institute
@@ -320,10 +336,11 @@ Provides overall governance for the Peppol eDelivery network.
 Peppol:: Pan-European Public Procurement Online
 Peppol Authority:: An organisation assigned the responsibility to provide governance for the implementation and use of Peppol within a defined domain +
 http://peppol.eu/who-is-who/Peppol-authorities/
-Peppol Participant:: In this document: An organization addressable in the Enhanced Peppol eDelivery network for sending and receiving Business Documents, directly or indirectly through relaying parties. +
-In OpenPeppol Transport Infrastructure Agreement: An organization, Contracting Authority or Economic Operator, using the Peppol Transport Infrastructure for exchange of Business Documents.
+Participant identifier:: Participant identifiers relate to technical entities and are used in all kinds of transport
+level documents as well as in business documents. See also the Peppol Policy for use of identifiers.
+Peppol Participant:: _In this document:_ An organization addressable in Peppol Payment for sending and receiving Business Documents, directly or indirectly through relaying parties, also called a *Peppol Payment Participant* +
+_In OpenPeppol Transport Infrastructure Agreement:_ An organization, Contracting Authority or Economic Operator, using the Peppol Transport Infrastructure for exchange of Business Documents.
 PKI:: Public Key Infrastructure
-PPID:: Peppol Participant ID
 RC4:: Reception Acknowledgement Message
 RC4b:: Exception Handling
 REM:: Registered Electronic Mail
@@ -340,13 +357,24 @@ XML:: Extensible Mark-up Language
 
 == Document conventions
 
-The keywords “shall”, “should” and “may” are used as described in link:#ref-01[[1\]].
+The keywords “shall”, “should” and “may” are used as described in link:#ref-01[[1\]]:
 
-The keywords “comply” and “conform” are used as described in link:#ref-02[[2\]].
+- The term *SHALL* , means that the
+definition is an absolute requirement of the specification.
 
+- The term *SHOULD* means that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.
+
+- The term *MAY* means that an item is truly optional.  One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item.
+
+The keywords “comply” and “conform” are used as described in link:#ref-02[[2\]]:
+
+- *Compliant:* Some features in the architecture specification are not implemented, but all features implemented are covered by the specification, and in accordance with it.
+
+- *Conformant:* All the features in the architecture specification are implemented in accordance with the specification, but
+some more features are implemented that are not in accordance with it.
 
 == Actors involved in the governance of this document
-The following actors will collaboratively provide governance for the main elements involved in the solution for the use of Enhanced Peppol eDelivery for transport of ISO 20022-based financial messages:
+The following actors will collaboratively provide governance for the main elements involved in the solution for the use of Peppol Payment for transport of ISO 20022-based financial messages:
 
 [cols="1,5", options="header"]
 |===
@@ -360,7 +388,7 @@ h| Bits and DFØ
 | ISO 20022-based financial messages and their use to support file-based payments
 
 h| Bits and DFØ
-| Technical specifications relevant for Enhanced Peppol eDelivery
+| Technical specifications relevant for Peppol Payment
 
 h| DFØ
 | Certification of Peppol AP Providers
@@ -376,7 +404,7 @@ The specifications for use of the ISO 20022-based financial messages are governe
 * Specifications will be maintained on an annual basis based on changes in the base specifications and requests received from the market;
 * It is expected that 3-4 versions of a specification will be available for use by the market at any given point in time.
 
-The rulebook and the specifications related to the Enhanced Peppol eDelivery network will be governed by a corporation between Bits and DFØ in accordance with the procedures outlined in link:#ref-19[[19\]]. The key principles of these procedure are:
+The rulebook and the specifications related to Peppol Payment will be governed by a cooperation between Bits and DFØ in accordance with the procedures outlined in link:#ref-19[[19\]]. The key principles of these procedure are:
 
 * New versions of specifications and components will be developed in an open and transparent manner in consultation with the involved stakeholders;
 * To allow a smooth and friction free transition, two versions of the element subject to maintenance must be allowed;
@@ -390,30 +418,51 @@ The rulebook and the specifications related to the Enhanced Peppol eDelivery net
 
 = Vision and Objectives
 
-
 == Vision
 
-The Norwegian banks are in the process of implementing ISO 20022-based messages for handling of payments, such as payment instructions from customers or notifications sent to customers. This development implies an introduction of ISO 20022-based massages in the bank-customer interface and a gradual phase-out of the currently established formats. As part of this implementation there have also been a growing recognition for improvements to the communication infrastructures used. It is recognised that any future communication infrastructure used in the bank-customer interface need to build upon infrastructures and standards commonly accepted in the market and provide the technical and legal security required for this type of business transactions.
+ISO 20022-based financial messages are the established standard for the
+bank-customer interface in the Norwegian market. Reliable exchange
+of these messages requires a communication infrastructure that builds
+on commonly accepted market standards and provides the technical and
+legal security required for payment transactions between banks and
+their customers.
 
-The Peppol eDelivery network, currently used by some 90.000 private and public entities being serviced by more than 50 access points and exchanging more than 35 million business documents in 2016, represents such an infrastructure.
+The Peppol eDelivery network provides such an infrastructure. Originally
+established for public procurement and now in widespread use across
+Europe for exchange of business documents, Peppol offers a proven
+four-corner model, an open and accredited service-provider market, and
+a recognised security and trust framework.
 
-The vision of this initiative is to introduce an enhanced version of the Peppol eDelivery network as the common solution for transport of ISO 20022-based financial messages.
+The vision of Peppol Payment is to operate an enhanced version of the
+Peppol eDelivery network as the common Norwegian solution for transport
+of ISO 20022-based financial messages between banks and their customers.
+DFØ acts as Peppol Authority for the Norwegian market and as domain
+owner for Peppol Payment, providing governance for its continued
+operation, evolution, and interoperability with the wider Peppol
+network.
 
 === Success criteria
 
-The initiative is considered a success when:
+Peppol Payment is considered successful when:
 
-* A customer using the Enhanced Peppol eDelivery network can switch bank without making changes to its technical infrastructure.
-* A customer using the Enhanced Peppol eDelivery network can change Peppol access point provider without having to make changes to its business application.
-* The Enhanced Peppol eDelivery for secure file transfer of ISO 20022-based financial messages can be used by all private and public entities in the Norwegian market without any changes or additions.
-* The Enhanced Peppol eDelivery for secure file transfer of ISO 20022-based financial messages can be used outside Norway without any changes or additions.
-* This rulebook and its associated standards and specifications can be sent to an external software developer who can build a solution which is interoperable with other existing solutions.
-* Readers understands the rulebook and find all information they need in the rulebook, its attachments and referred documents.
+* A customer using Peppol Payment can switch bank without making
+changes to its technical infrastructure.
+* A customer using Peppol Payment can change Peppol Access Point
+provider without making changes to its business application.
+* Peppol Payment can be used by all private and public entities in the
+Norwegian market without any changes or additions.
+* Peppol Payment can be used outside Norway without any changes or
+additions.
+* This Rulebook and its associated standards and specifications enable
+an external software developer to build a solution that is
+interoperable with other compliant solutions.
+* Readers understand the Rulebook and find the information they need
+in the Rulebook, its attachments and referred documents.
 
 
 == Objectives
 
-The objective of this rulebook is to identify and describe the rules, principles and requirements, for the use of the Enhanced Peppol eDelivery for transport of ISO 20022-based financial messages between the banks and their customers in the Norwegian market. To achieve this the rulebook makes extensive use of references to technical specifications providing the detailed normative technical content as illustrated below.
+The objective of this rulebook is to identify and describe the rules, principles and requirements, for the use of Peppol Payment for transport of ISO 20022-based financial messages between the banks and their customers in the Norwegian market. To achieve this the rulebook makes extensive use of references to technical specifications providing the detailed normative technical content as illustrated below.
 
 image::images/objectives.png[]
 
@@ -434,11 +483,11 @@ Any party claiming compliance to the rules, principles and requirements identifi
 
 
 == Description of scope
-The scope of this rulebook is to identify and describe relevant rules, principles and requirements for the use of the Enhanced Peppol eDelivery for transport of ISO 20022-based financial messages between the banks and their customers, including
+The scope of this rulebook is to identify and describe relevant rules, principles and requirements for the use of Peppol Payment for transport of ISO 20022-based financial messages between the banks and their customers, including
 
-* the services and service levels (SLA) to be provided by banks, customers and their service providers;
-* the technical content of, and relationship between, services provided. The rulebook will however not in itself define the actual technical specifications other than by reference;
-* the transport of ISO 20022-based financial messages between the banks and their customers, and will not cover transport of the messages between the banks (interbank);
+* the services and service levels (SLA) to be provided by banks, customers and their service providers
+* the technical content of, and relationship between, services provided. The rulebook will however not in itself define the actual technical specifications other than by reference
+* the transport of ISO 20022-based financial messages between the banks and their customers, and will not cover transport of the messages between the banks (interbank)
 * the existence of legally binding agreements between the actors and the principle content of such agreements, but will not provide the actual legal text of the agreements.
 
 This does however not prevent all or parts of this document to be relevant also for other use cases, such as interbank communications.
@@ -448,11 +497,11 @@ The below figure serves to illustrate the scope of this document.
 .Scope of the Rulebook
 image::images/scope.png[]
 
-The *business level* is focused on the business agreement and use of file-based payment services (e.g. general payments, salary, etc.) between the customer and its bank. The business agreement should state that the parties will use Enhanced Peppol eDelivery, their responsibilities for connecting to an accredited Peppol Access Point as well as registration of the business documents they may receive in a Peppol SMP.
+The *business level* is focused on the business agreement and use of file-based payment services (e.g. general payments, salary, etc.) between the customer and its bank. The business agreement should state that the parties will use Peppol Payment, their responsibilities for connecting to an accredited Peppol Access Point as well as registration of the business documents they may receive in a Peppol SMP.
 
 The *Application level* is focused on the use of ISO 20022-based financial messages, identification of the specifications relevant for the payment process (including what messages to use when, and how to handle errors and exceptions, the syntax to use and what information to place where in the files), identification of the requirements for securing the messages and service limitations (e.g. max. file size, timeouts, etc.) and the requirements for secured transfer of files between the bank, customer and their Peppol access points.
 
-The *messaging and transport level* is focused on the agreements and technical specifications for how to interface and interact with the Enhanced Peppol eDelivery network as well as the services and service levels to be observed by the actors involved in this infrastructure.
+The *messaging and transport level* is focused on the agreements and technical specifications for how to interface and interact with Peppol Payment as well as the services and service levels to be observed by the actors involved in this infrastructure.
 
 
 == Prerequisites
@@ -460,10 +509,15 @@ The *messaging and transport level* is focused on the agreements and technical s
 The following principles are considered as prerequisites for this document:
 
 * Each actor shall be free to choose an accredited service provider based on its own business requirements;
-* All actors involved in the Enhanced Peppol eDelivery network shall ensure that their implementation complies to all relevant specifications and agreements and has sufficient capacity to meet expectations;
+* All actors involved in Peppol Payment shall ensure that their implementation complies to all relevant specifications and agreements and has sufficient capacity to meet expectations;
 * The ISO 20022-based financial messages exchanged shall be compliant to the relevant Message Implementation Guidelines;
-* The technical specifications applicable for the Enhanced Peppol eDelivery shall be fully conformant to the technical specifications maintained and approved by DFØ;
-* The final set of agreements governing the use of the Enhanced Peppol eDelivery solution for transport of ISO 20022-based financial messages shall be positioned as an Application Domain Agreement and be in conformance to the results from the on-going revision of the OpenPeppol Transport Infrastructure Agreement.
+* Implementations and services participating in Peppol Payment shall
+conform to the technical specifications maintained and approved by
+DFØ as Peppol Authority for the payment domain.
+* The agreements governing the use of Peppol Payment shall be
+conformant to the OpenPeppol agreement framework and consistent
+with the contractual relationships described in
+<<contractual-relationships,Chapter 9>>.
 
 
 = The business level
@@ -580,7 +634,7 @@ Account report
 | The Debtor/Creditor will receive a periodic report from its agent about transactions made on its account for reconciliation of general ledger and decision-/liquidity-systems.
 |===
 
-To support the implementation of these business scenarios in the Enhanced Peppol eDelivery network, a set of unique process and document identifiers has been developed and are available from link:ref-20[[20\]].
+To support the implementation of these business scenarios in Peppol Payment, a set of unique process and document identifiers has been developed and are available from link:#ref-20[[20\]].
 
 
 = The messaging and transport domain
@@ -604,7 +658,7 @@ At the messaging and transport level the following roles are involved:
 | Function
 
 h| Peppol Participant
-| A private or public entity using the Enhanced Peppol eDelivery network to send or receive Business Documents (i.e. an ISO 20022-based financial message).
+| A private or public entity using Peppol Payment to send or receive Business Documents (i.e. an ISO 20022-based financial message).
 
 A Peppol Participant can act in any of the business roles identified in point 4 above.
 
@@ -633,7 +687,7 @@ h| CertPub Locator
 
 == The role of the Peppol SMP
 
-Each Peppol Participant using the Enhanced Peppol eDelivery network need to be registered in a Peppol SMPfootnote:[The Peppol SMP service used in the Norwegian market is known as ELMA.]. The Peppol SMP is a service, or a repository, containing information about the identity of the Peppol Participant (the Peppol Participant ID), the type of financial messages it can receive (receive capabilities) and the Peppol AP to which the messages should be delivered.
+Each Peppol Participant using Peppol Payment need to be registered in a Peppol SMPfootnote:[The Peppol SMP service used in the Norwegian market is known as ELMA.]. The Peppol SMP is a service, or a repository, containing information about the identity of the Peppol Participant (the Peppol Participant ID), the type of financial messages it can receive (receive capabilities) and the Peppol AP to which the messages should be delivered.
 
 The actual registration in the SMP will be done by the Peppol AP Provider.
 
@@ -648,11 +702,11 @@ IMPORTANT: The provider of Peppol SMP services for ISO 20022-based financial mes
 
 == The role of a Peppol AP Provider
 
-A Peppol Participant, i.e. a sender or receiver of ISO 20022-based financial messages, will utilise a Peppol AP service to gain access to the Enhanced Peppol eDelivery Network. The provider of such services, the Peppol AP Provider, can be compared to the mailman in a traditional physical mail system. Analogue to this it follows that the Peppol AP Provider does not have any responsibility for the content inside of the envelope being handled. Due to the introduction of end-to-end security in the Enhanced Peppol eDelivery network, the Peppol AP Provider is not even capable of reading or processing the payload within the envelope.
+A Peppol Participant, i.e. a sender or receiver of ISO 20022-based financial messages, will utilise a Peppol AP service to gain access to Peppol Payment. The provider of such services, the Peppol AP Provider, can be compared to the mailman in a traditional physical mail system. Analogue to this it follows that the Peppol AP Provider does not have any responsibility for the content inside of the envelope being handled. Due to the introduction of end-to-end security in Peppol Payment, the Peppol AP Provider is not even capable of reading or processing the payload within the envelope.
 
-On the other hand, there is a requirement on the Peppol AP Providers participating in the Enhanced Peppol eDelivery network to offer services and service levels conformant to the stated requirements in link:#ref-16[[16\]]. This include a requirement on the Peppol AP provider to maintain an internal register of addresses suitable for routing of received messages and acknowledgements to the correct Debtor/Creditor.
+On the other hand, there is a requirement on the Peppol AP Providers participating in Peppol Payment to offer services and service levels conformant to the stated requirements in link:#ref-16[[16\]]. This include a requirement on the Peppol AP provider to maintain an internal register of addresses suitable for routing of received messages and acknowledgements to the correct Debtor/Creditor.
 
-IMPORTANT: A Peppol AP Provider offering services in the Enhanced Peppol eDelivery network shall have its services accredited as conformant to the SLA requirements for providers of Peppol Access Points services in the Enhanced Peppol eDelivery network link:#ref-16[[16\]].
+IMPORTANT: A Peppol AP Provider offering services in Peppol Payment shall have its services accredited as conformant to the SLA requirements for providers of Peppol Access Points services in Peppol Payment link:#ref-16[[16\]].
 
 
 == The role of the CertPub services
@@ -670,6 +724,28 @@ CertPub is realized as a distributed component in the enhanced Peppol eDelivery 
 
 = Key security, packaging and routing requirements
 
+This chapter identifies the aspects of message security,
+packaging and routing that apply in Peppol Payment, and
+points to the normative references that define the detailed
+requirements for each aspect. The following table gives an
+overview.
+
+[cols="2h,2,^1"]
+|===
+| Aspect | Primary actor | Reference
+
+| Security                | All actors                | <<ref-13,[13]>>
+| Payload validation      | Peppol Participant        | <<ref-12,[12]>>
+| Packaging               | Sending Participant       | <<ref-17,[17]>>
+| Addressing              | Sending Participant       | <<ref-11,[11]>>
+| Processing metadata     | Sending Participant       | <<ref-21,[21]>>
+| Audit trail and evidence| Peppol AP Provider        | <<ref-18,[18]>>
+|===
+
+The sections that follow describe each aspect. Requirements
+are stated in call-out boxes with the keywords "shall",
+"should" and "may" as defined in <<ref-01,[1]>>.
+
 == Business level security
 
 A key aspect of business level security is to ensure that an individual or legal entity is authorized to execute a given operation, such as debiting an account for a certain amount.
@@ -682,7 +758,8 @@ Such verification is typically done through
 
 == Secure message exchange
 
-A feasibility study issued by the Norwegian banks identifies the basic requirements for secure and reliable exchange of financial messages between banks and their customers. Besides the traditional key elements of secure and reliable messaging discussed in the sub-sections below, the reports emphasise the need to establish a qualified certificate provider to facilitate security in an environment where the sender and receiver are more or less unknown for each other. These basic requirements have been further elaborated in link:#ref-13[[13\]] which defines the minimum security requirements for data transport in the financial industry. This specification defines requirements related to key security aspects such as:
+The security requirements for Peppol Payment are defined in
+<<ref-13,[13]>> and address:
 
 * Confidentiality;
 * Authentication;
@@ -690,90 +767,177 @@ A feasibility study issued by the Norwegian banks identifies the basic requireme
 * Non-repudiation of origin and receipt; and
 * The use of trust anchor.
 
-The document defines requirements to be observed by all actors involved in the process.
+The requirements defined in <<ref-13,[13]>> apply to all
+actors involved in the exchange.
 
-IMPORTANT: Peppol Participants and Peppol AP Providers shall ensure that the services they implement and operate are in conformance to the security requirements defined in link:#ref-13[[13\]].
+IMPORTANT: Peppol Participants and Peppol AP Providers shall ensure
+that the services they implement and operate are in
+conformance to the security requirements defined in
+<<ref-13,[13]>>
 
-IMPORTANT: The provider of the CertPub Publisher service shall ensure that the services they implement and operate are in conformance to the security requirements defined in link:#ref-13[[13\]].
+IMPORTANT: The provider of the CertPub Publisher service shall ensure
+that the services they implement and operate are in
+conformance to the security requirements defined in
+<<ref-13,[13]>>
+
 
 
 == Validation of business transactions
 
-Validation is used to ensure that the content of a message is technically correct and complies to its governing specification(s). This is typically done by validating an XML instance document against its governing XML Schema and/or by running a set of schematron rules to validate the actual content.
+Validation ensures that a business transaction is technically
+correct and compliant with its governing specifications. This
+is typically done by validating the XML instance against its
+schema and applying schematron rules to the content.
 
-IMPORTANT: The Peppol Participant acting in the role as sender of an ISO 20022-based financial messages shall ensure that the content of the ISO 20022-based financial message is compliant to the appropriate specification in link:#ref-12[[12\]].
 
-IMPORTANT: The Peppol Participant acting in the role as receiver of an ISO 20022-based financial messages may validate that the content of the ISO 20022-based financial message is compliant to the appropriate specification in link:#ref-12[[12\]].
+IMPORTANT: The Peppol Participant acting in the role as sender of an
+ISO 20022-based financial message shall ensure that the
+content of the ISO 20022-based financial message is compliant
+to the appropriate specification in <<ref-12,[12]>>.
 
-IMPORTANT: If the receiver of an ISO 20022-based financial messages detects errors during validation or processing it shall advise the sender accordingly by return of an error message as specified in link:#ref-12[[12\]].
+IMPORTANT: The Peppol Participant acting in the role as receiver of an
+ISO 20022-based financial message may validate that the
+content of the ISO 20022-based financial message is compliant
+to the appropriate specification in <<ref-12,[12]>>
 
-IMPORTANT: The sending Peppol AP provider offering services in the Enhanced Peppol eDelivery network shall ensure that the file sent is compliant to all appropriate specification for the Enhanced Peppol eDelivery network.
+IMPORTANT: If the receiver of an ISO 20022-based financial message
+detects errors during validation or processing it shall
+advise the sender accordingly by return of an error message
+as specified in <<ref-12,[12]>>.
+
+IMPORTANT: The sending Peppol AP Provider shall ensure that the file
+sent is compliant to all appropriate specifications for the
+Peppol Payment.
+
 
 
 == Packaging
 
-Before sending an ISO 20022-based financial message, the XML-file need to be prepared and packaged into an appropriate envelope format.
+The ISO 20022-based financial message is signed and packaged
+in nested ASiC-E containers before transmission. The
+packaging structure is described in
+<<asic_e_archive,Section 8.2.5>> and the ASiC-E profile is
+defined in <<ref-17,[17]>>.
 
-IMPORTANT: The sender of an ISO 20022-based financial messages shall ensure that the message is packaged for transmission in compliance to link:#ref-17[[17\]].
+IMPORTANT: The sender of an ISO 20022-based financial message shall
+ensure that the message is packaged for transmission in
+compliance to <<ref-17,[17]>>.
 
 
 == Addressing
 
-To facilitate routing of the envelope between Peppol APs, even after its content is encrypted, there is also a need to carry the basic addressing information and information on the type of data carried in the envelope outside of the actual financial message itself. This is typically done using some form of a header that carries data about the business transaction carried in the envelope.
+To enable routing between Peppol APs after the payload is
+encrypted, addressing information and business document type
+must be carried outside the encrypted payload. This is done
+using the SBDH envelope defined in <<ref-11,[11]>>.
 
-IMPORTANT: The sender of an ISO 20022-based financial messages shall ensure that the required addressing information is available in compliance to link:#ref-11[[11\]].
-
+IMPORTANT: The sender of an ISO 20022-based financial message shall
+ensure that the required addressing information is available
+in compliance to <<ref-11,[11]>>.
 
 == Processing metadata
 
-To facilitate internal routing and correct processing of the business transaction by the receiver, there is also a need to carry some metadata about the customer relationship between the bank and its customer outside of the actual ISO 20022-based financial message.
+Additional information about the customer relationship between
+the bank and its customer, needed for internal routing and
+correct processing by the receiver, is carried in a separate
+metadata file. The metadata file structure is defined in
+<<ref-21,[21]>>.
 
-IMPORTANT: The sender of an ISO 20022-based financial messages shall ensure that the required metadata-file is available in compliance to link:#ref-21[[21\]].
+
+IMPORTANT: The sender of an ISO 20022-based financial message shall
+ensure that the required metadata-file is available in
+compliance to <<ref-21,[21]>>
 
 
 == Audit trail and evidence
 
-An audit trail is a chronological record, or set of records, that provide documentary evidence of the sequence of activities that have affected a message. In a process involving several actors and roles, an audit trail can be established by collecting acknowledgements generated at different steps in the process.
-
-IMPORTANT: Peppol AP Providers offering services in the Enhanced Peppol eDelivery network shall log all Peppol Business Documents/payloads that they send or receive.
-
-IMPORTANT: Peppol AP Providers offering services in the Enhanced Peppol eDelivery network shall implement procedures to follow-up and initiate investigation if acknowledgments are not received.
-
-IMPORTANT: In case of non-delivery, the Peppol AP Provider shall inform the Peppol Participant. The Peppol AP Provider shall not do a re-send of messages.
-
-In addition to the logging, which primarily is done for operational purposes, the actors are required to generate and store secure evidence of the documents exchanged.
-
-IMPORTANT: Peppol AP Providers offering services in the Enhanced Peppol eDelivery network shall generate and store REM evidence in compliance to link:#ref-18[[18\]] for the Peppol Business Documents/payloads they handle.
+Audit trails provide documentary evidence of the actions
+taken on a message across the actors involved. In Peppol
+Payment they are established through operational logging by
+Peppol AP Providers and through REM evidence generated at
+transport level.
 
 
-= Enhanced Peppol eDelivery
+IMPORTANT: Peppol AP Providers shall log all Peppol Business
+Documents/payloads that they send or receive.
+
+IMPORTANT: Peppol AP Providers shall implement procedures to follow-up
+and initiate investigation if acknowledgments are not received.
+
+IMPORTANT: In case of non-delivery, the Peppol AP Provider shall inform
+the Peppol Participant. The Peppol AP Provider shall not
+re-send messages.
+
+IMPORTANT: Peppol AP Providers shall generate and store REM evidence
+in compliance to <<ref-18,[18]>> for the Peppol Business
+Documents/payloads they handle.
 
 
-== Peppol eDelivery vs. Enhanced Peppol eDelivery
+= Peppol Payment
+
+
+== Peppol eDelivery vs. Peppol Payment
 
 
 === Peppol eDelivery
 
-The Peppol eDelivery network as currently used for e.g. electronic invoicing, is a profile of the European Commission Connecting Europe Facility (CEF) eDelivery Digital Service Infrastructure (DSI), or a Peppol eDelivery for short.
+The Peppol eDelivery network is the underlying transport
+infrastructure on which Peppol Payment is built. It originated
+as a profile of the European Commission's Connecting Europe
+Facility (CEF) eDelivery Digital Service Infrastructure and is
+in widespread use across Europe for exchange of business
+documents.
+
+In its standard form, the Peppol eDelivery network provides
+AP-to-AP message exchange between Peppol Participants, with
+discovery through the Service Metadata Locator (SML) and
+Service Metadata Publisher (SMP), and authentication through
+OpenPeppol PKI.
 
 .Peppol eDelivery
 image::images/peppol-edelivery.png[]
 
 
-=== The Enhanced Peppol eDelivery network
 
-To provide support for end-to-end security and reliable messaging, as well as increased service levels, required for electronic communication by the public procurement directives, an enhanced version of the Peppol eDelivery network has been established.
+=== Peppol Payment
 
-The specifications for this enhanced version of the Peppol eDelivery network were developed and tested as part of the e-SENS project as well as by DFØ, and are expected to become a part of the Peppol eDelivery network specifications.
+Peppol Payment uses an enhanced version of the Peppol eDelivery
+network to meet the additional requirements for end-to-end
+security, reliability and traceability that apply to the
+exchange of financial messages between banks and their customers.
 
-The main features of the Enhanced Peppol eDelivery network is that it supports a higher level of security, including encryption of documents and the ability to track and trace all messages sent throughout the network.
+The architecture is organised in two layers, with supporting
+infrastructure underneath, as illustrated in Figure 5.
 
-.Enhanced Peppol eDelivery
-image::images/enhanced-peppol-edelivery.png[]
+The *end-to-end layer* covers the exchange between corner 1 and
+corner 4 (that is, between the Peppol Participants). At this layer the business payload (ISO 20022-based financial
+messages and the Payment Extras RC4/RC4b) is signed, encrypted
+and packaged in nested ASiC-E containers using business
+certificates published through CertPub. The packaging structure
+is described in detail in <<asic_e_archive,Section 8.2.5>>.
 
-== Building blocks of the Enhanced Peppol eDelivery network
+The *AP-to-AP layer* covers the exchange between corner 2 and
+corner 3 (that is, between the Peppol AP Providers). At this
+layer the message is transported using the AS4 protocol with
+mutual TLS authentication via OpenPeppol PKI, and REM evidence
+is generated to document delivery.
 
-The Enhanced Peppol eDelivery network is built by combining a set of standardised building blocks, some of which are available as open source software. A short description of the different components (building blocks) of the Enhanced eDelivery network is given in the following sub-sections.
+*Supporting infrastructure* enables both layers: SML and SMP
+for AP-to-AP addressing, CertPub Locator and CertPub Publisher
+for the certificates used in end-to-end security, and the
+OpenPeppol Certificate Authority for the Access Point
+certificates used in AP-to-AP authentication.
+
+.Peppol Payment, layered architecture
+image::images/peppol-payment-architecture.jpg[]
+
+The individual building blocks shown in Figure 5 are described
+in detail in <<building-blocks,Section 8.2>>.
+
+[[building-blocks]]
+== Building blocks of Peppol Payment
+
+The Peppol Payment is built by combining a set of standardised building blocks, some of which are available as open source software. A short description of the different components (building blocks) of Peppol Payment is given in the following sub-sections.
 
 
 === Service Metadata Locator (SML)
@@ -783,7 +947,7 @@ The SML is a standard component of the well-established Peppol eDelivery network
 The SML is the only centralised component in the Peppol eDelivery network.
 // , and is currently operated by the EC unit DG DIGIT.
 
-The Enhanced Peppol eDelivery network implies no changes to the Peppol SML service.
+The Peppol Payment implies no changes to the Peppol SML service.
 
 
 === Service Metadata Publisher (SMP)
@@ -794,20 +958,20 @@ The SMP is a distributed component in the Peppol eDelivery network.
 
 The key information elements exposed by the Peppol SMP for each Peppol Participant are:
 
-* The Peppol Participant ID (PPID) used to identify the Peppol Participant in the eDelivery networkfootnote:[In the Norwegian market the “organisasjonsnummer” (Norwegian legal identity number) is used for this purpose.]
+* The Peppol Participant ID used to identify the Peppol Participant in the eDelivery networkfootnote:[In the Norwegian market the “organisasjonsnummer” (Norwegian legal identity number) is used for this purpose.]
 * The business process and type of business documents the Peppol Participant can receive
 * The Peppol AP to which the business document shall be delivered
 
-. Key information elements exposed by ELMA.
+.Key information elements exposed by ELMA.
 image::images/smp-key-information.png[]
 
 === CertPub Publisher (formerly Business Certificate Publisher (BCP))
 
-The CertPub Publisher link:#ref-25[[25\]] is a new component introduced with the Enhanced Peppol eDelivery Network.
+The CertPub Publisher link:#ref-25[[25\]] is a new component introduced with Peppol Payment.
 
 The role of the CertPub Publisher (Certificate server) is to store the public key of a the encryption certificate for a receiver who wishes to receive encrypted documents. This makes it possible to introduce end-to-end security. The service offers retrieval of the public key when a valid combination of participant identifiers and business process are used for the lookup.
 
-The key information elements exposed by the CertPub Publisher for each Peppol Participant in the Enhanced Peppol eDelivery network are:
+The key information elements exposed by the CertPub Publisher for each Peppol Participant in Peppol Payment are:
 
 * The Peppol Participant ID used to identify the Peppol Participant in the eDelivery network
 * The business process for which a given business certificate is used
@@ -819,22 +983,23 @@ image::images/bcp-key-information.png[]
 
 === CertPub Locator
 
-The CertPub Locator link:#ref-25[[25\]] is a new component introduced with the Enhanced Peppol eDelivery Network.
+The CertPub Locator link:#ref-25[[25\]] is a new component introduced with Peppol Payment.
 
 CertPub Locator is heavily influenced by Peppol SML. The main difference is use of REST where Peppol SML uses DNS.
 
 The role of the CertPub Locator is to discover the CertPub Publisher used by a given Peppol Participant.
 
 
+[[asic_e_archive]]
 === ASiC-E archive
 
-The ASiC-E (Associated Signature Containers – Extended) is a new component introduced with the Enhanced Peppol eDelivery network.
+The ASiC-E (Associated Signature Containers – Extended) is a new component introduced with Peppol Payment.
 
 ASiC-E is a file format to package data of various types into a zip-folder (the ASiC-E archive). Each ASiC-E archive can have payload (e.g. an ISO 20022-based financial message), additional information or metadata associated with it that can be protected by a signature.
 
-The profile of ASiC-E as implemented in the Enhanced Peppol eDelivery network is defined in the technical specification provided by the e-Sense project link:#ref-17[[17\]].
+The profile of ASiC-E as implemented in Peppol Payment is defined in the technical specification provided by the e-Sense project link:#ref-17[[17\]].
 
-In the Enhanced Peppol eDelivery network two instances of ASiC-E are used. The inner ASiC-E archive contains the actual business documentfootnote:[In case of straight through processing the Inner ASiC-E archive will also carry the signature generated by applying the Bank certificate.] and its associated metadata file, e.g. a pain.001- message and the metadata file placed in the root folder and the electronic seal of the sender is placed in the META-INF folder to prove integrity.
+In Peppol Payment two instances of ASiC-E are used. The inner ASiC-E archive contains the actual business documentfootnote:[In case of straight through processing the Inner ASiC-E archive will also carry the signature generated by applying the Bank certificate.] and its associated metadata file, e.g. a pain.001- message and the metadata file placed in the root folder and the electronic seal of the sender is placed in the META-INF folder to prove integrity.
 
 .Content of inner ASiC-E archive.
 image::images/inner-asic.png[]
@@ -862,18 +1027,18 @@ Information in the SBD and SBDH can be categorized into the following 4 categori
 * Document Processing Context
 * Payload
 
-Document Routing information is captured in the 'Sender' and 'Receiver' data structures of the SBD/SBDH and it is used to identify the Peppol Participant acting in the roles as sender and receiver using PPID as unique identifiers.
+Document Routing information is captured in the 'Sender' and 'Receiver' data structures of the SBD/SBDH and it is used to identify the Peppol Participant acting in the roles as sender and receiver using Participant identifiers as unique identifiers.
 
 Document Identification information is captured in the 'DocumentIdentification' data structure of the SBD/SBDH. It is used to identify the specification to which the actual business document content enclosed inside the SBD complies. This information may be used by the sender and recipient to identify and route the message to the appropriate business application without having to open the business document payload.
 
 Document Processing Context is captured in the 'BusinessScope' data structure of the SBD/SBDH. It is used to provide parameters for processing the business document in the context of a business process supported.
 
-The payload represents the actual business document, or more precisely the outer ASiC container in the Enhanced PEPPOL eDelivery network.
+The payload represents the actual business document, or more precisely the outer ASiC container in Peppol Payment.
 
 
 === Metadata file
 
-The metadata file is a new component introduced with the Enhanced Peppol eDelivery network.
+The metadata file is a new component introduced with Peppol Payment.
 
 The function of the metadata file is to carry additional information about the message carried in the payload to facilitate correct internal routing and processing by the receiving Peppol Participants.
 
@@ -888,7 +1053,7 @@ The metadata file may include the following information elements:
 | Representation
 
 | Customer ID
-| An identifier of the sender (corner 1) of the Enhanced Peppol transmission. Typically, an identifier issued by the receiver, for instance a customer id.
+| An identifier of the sender (corner 1) of a Peppol Payment transmission. Typically, an identifier issued by the receiver, for instance a customer id.
 | Alphanumeric 22 characters
 
 | Division
@@ -903,31 +1068,31 @@ The metadata file may include the following information elements:
 
 === Acknowledgments and exception reporting
 
-The Enhanced Peppol eDelivery network introduces some enhanced and new requirements for the use of acknowledgments and exception reporting to support the requirements for reliability and full traceability of the message exchange.
+Peppol Payment introduces some enhanced and new requirements for the use of acknowledgements and exception reporting to support the requirements for reliability and full traceability of the message exchange.
 
 As responsibility for processing is transferred from one role to another, the actor performing a given role is required to generate and forward an acknowledgment to the preceding role as illustrated in Figure 10.
 
 .Use of confirmation message (RC4) and exception report (RC4b).
-image::images/achnowledgements.png[]
+image::images/acknowledgements.png[]
 
 The receiving Peppol AP will generate and return an MDN (Message Delivery Notification) to the sending Peppol AP.
 
-The receiving Peppol Participant will generate and return an confirmation message (known as RC4 link:#ref-22[[22\]]) to confirm that the transmission is received before starting un-packing and processing of the ASiC-E archive.
+The receiving Peppol Participant will generate and return a confirmation message (known as RC4 link:#ref-22[[22\]]) to confirm that the transmission is received before starting un-packing and processing of the ASiC-E archive.
 
 If any exceptions are detected during the un-packaging and processing of the ASiC-E archive, such as errors related to signature validation or decryption, an exception report (known as RC4b link:#ref-23[[23\]]) is created and returned to the Sending Peppol Participant.
 
-The Reception Acknowledgment Message link:#ref-22[[22\]] and Handling Exception Message link:#ref-23[[23\]] are new components introduced with the Enhanced Peppol eDelivery network. Due to network configuration and priorities, the sending Peppol Participant may in some cases receive an RC4b (exception report) before the corresponding RC4 (acknowledgment). The sequence in which these two messages are received shall not be considered significant.
+The Reception Acknowledgment Message link:#ref-22[[22\]] and Handling Exception Message link:#ref-23[[23\]] are new components introduced with Peppol Payment. Due to network configuration and priorities, the sending Peppol Participant may in some cases receive an RC4b (exception report) before the corresponding RC4 (acknowledgment). The sequence in which these two messages are received shall not be considered significant.
 
-There is a requirement on the Peppol AP providers offering services in the Enhanced Peppol eDelivery network to make all received acknowledgments and exception reports available to the Peppol Participant. The actual content and structure of how this is done is however left for the Peppol AP provider and Peppol Participant to agree.
+There is a requirement on the Peppol AP providers offering services in Peppol Payment to make all received acknowledgments and exception reports available to the Peppol Participant. The actual content and structure of how this is done is however left for the Peppol AP provider and Peppol Participant to agree.
 
-Even though there are obligations on each actor to follow-up and initiate investigation if acknowledgments or exception reports are not received, it is the ultimately the Sending Peppol Participant who shall ensure that appropriate responses ate received.
+Even though there are obligations on each actor to follow-up and initiate investigation if acknowledgments or exception reports are not received, it is the ultimately the Sending Peppol Participant who shall ensure that appropriate responses are received.
 
 
 === MDN
 
 The MDN is a standard component of the well-established Peppol eDelivery network link:#ref-9[[9\]] used to provide an acknowledgment on messages exchanged between Peppol APs.
 
-To meet the increased requirements for security and trust required for exchange of financial messages, an enhanced version of the MDN will be used in the Enhanced Peppol eDelivery network.
+To meet the increased requirements for security and trust required for exchange of financial messages, an enhanced version of the MDN will be used in Peppol Payment.
 
 This enhanced version of the MDN implements two key features:
 
@@ -937,12 +1102,12 @@ This enhanced version of the MDN implements two key features:
 
 === REM evidences
 
-As the exchange of financial messages requires secure evidence of the message exchange, the Enhanced Peppol eDelivery network uses a part of REM (Registered Electronic Mail) standardized by ETSI.
+As the exchange of financial messages requires secure evidence of the message exchange, Peppol Payment uses a part of REM (Registered Electronic Mail) standardized by ETSI.
 
-REM evidence link:#ref-18[[18\]] is a new component introduced with the Enhanced Peppol eDelivery network to provide for non-repudiation, where the MDN (Message Disposition Notification) is put into the REM evidence by the Peppol AP provider. The REM evidence is then signed and stored by the Peppol AP provider
+REM evidence link:#ref-18[[18\]] is a new component introduced with Peppol Payment to provide for non-repudiation, where the MDN (Message Disposition Notification) is put into the REM evidence by the Peppol AP provider. The REM evidence is then signed and stored by the Peppol AP provider
 
 
-== Use of building blocks in the Enhanced Peppol eDelivery network
+== Use of building blocks in Peppol Payment
 
 By combining the building blocks described above, secure end-to-end messaging is achieved. A short description of the process of combining the components is given below. The technical details of this process may also be found at link:#ref-24[[24\]].
 
@@ -970,16 +1135,16 @@ Receiving Peppol Participant::
 
 === Signing, sealing and encryption
 
-Figure 10 below illustrates how the results of the different certificates are carried in the ASiC-E archives.
+Figure 11 below illustrates how the results of the different certificates are carried in the ASiC-E archives.
 
 .Use of signing, sealing and encryption certificates
 image::images/use-of-certificates.png[]
 
-Banks may issue business level certificates (Bank Certificates) to their customers (account owners). The purpose of signatures by Bank Certificates is to authenticate the business transition in case of straight through processing. The customers or their representatives signs the content of ISO 20022 based messages with those certificates.  The signatures should be validated by the application processing the ISO 20022 based message. 
+Banks may issue business level certificates (Bank Certificates) to their customers (account owners). The purpose of signatures by Bank Certificates is to authenticate the business transaction in case of straight through processing. The customers or their representatives signs the content of ISO 20022 based messages with those certificates.  The signatures should be validated by the application processing the ISO 20022 based message.
 
 The inner ASiC-E archive may carry one or more signatures resulting from applying Bank Certificates to the content of the ISO 20022-based financial message. Those signatures shall be seen as additional content-files and be signed using the business certificate.
 
-The business certificates are issued by Trust Service Providers approved by CerPub. The signatures based on those certificates are used for authenticating the sender (Corner 1) and ensure the integrity of the messages between Corner 1 and Corner 4.
+The business certificates are issued by Trust Service Providers approved by CertPub. The signatures based on those certificates are used for authenticating the sender (Corner 1) and ensure the integrity of the messages between Corner 1 and Corner 4.
 
 The inner ASiC-E archive shall carry the electronic seal generated by applying the business signing certificate issued to the sending Peppol Participant on the ISO 20022-based financial message.
 The following illustration shows an ASiC with a business signature (in blue) and a bank certificate based signature (in red).
@@ -989,7 +1154,7 @@ image::images/signatures-inside-asic.png[]
 
 == Open source components
 
-The components (building blocks) of the Enhanced eDelivery network are implemented as open source components or made available as part of commercially available software products.
+The components (building blocks) of Peppol Payment are implemented as open source components or made available as part of commercially available software products.
 
 The most significant open source components available to realise the functions needed for a sending or receiving Peppol Participant or Peppol AP Provider are described in the following sub-sections.
 
@@ -998,12 +1163,12 @@ The most significant open source components available to realise the functions n
 
 Oxalis is an open source implementation of a Peppol access point according to the specifications used by OpenPeppol. The project focuses on handling of messages in a secure manner. The project itself contains only those interfaces required by the specifications and interfaces needed to extend existing solutions with Peppol transmission capabilities or to create new services part of Peppol network. The project is written in Java.
 
-As from version 4.0 Oxalis provides full support for the Enhanced Peppol eDelivery network.
+Oxalis provides full support for Peppol Payment (As from version 4.0)
 
 
 === VEFA Peppol
 
-VEFA Peppol is an open source project implementing support for several of the building blocks used in the Enhanced Peppol eDelivery network, such as:
+VEFA Peppol is an open source project implementing support for several of the building blocks used in Peppol Payment, such as:
 
 * REM evidence
 * ICD
@@ -1015,6 +1180,7 @@ VEFA Peppol is an open source project implementing support for several of the bu
 This project may be utilized for one or more of the above building blocks. For instance, an implementation may use this project to implement generation of the SBDH.
 
 
+[[contractual-relationships]]
 = Contractual relationships
 
 The figure below gives an over view of the contractual relationships assumed to be present between the different actors/roles.
@@ -1040,18 +1206,18 @@ IMPORTANT: A Peppol Participant shall have a signed contract with its Peppol AP 
 This service provision agreement will govern the details related to the services offered by the Peppol AP Provider and how the Peppol AP service is connected to the internal ICT infrastructure of the Peppol Participant. The detailed content of this agreement is left for the parties to define.
 
 
-== The Peppol Agreement Framework for Enhanced Peppol eDelivery
+== The Peppol Agreement Framework for Peppol Payment
 
-The Peppol Agreement Framework for Enhanced Peppol eDelivery is a multilateral agreement between Peppol AP Providers for provision of Enhanced Peppol eDelivery services. The purpose of this agreement is secure a minimum set of common services and service levels.
+The Peppol Agreement Framework for Peppol Payment is a multilateral agreement between Peppol AP Providers for provision of Peppol Payment services. The purpose of this agreement is secure a minimum set of common services and service levels.
 
-The Peppol Agreement Framework for Enhanced Peppol eDelivery is built up of the following elements:
+The Peppol Agreement Framework for Peppol Payment is built up of the following elements:
 
-* The *Peppol Authority Agreement* which gives a Peppol Authority responsibility for the implementation and use of the Enhanced Peppol eDelivery network within its geographical or industrial juristictionfootnote:[DFØ acts as a Peppol Authority within the country of Norway, and has furthermore been assigned as Peppol Authority for the payment business domain.] domain;
-* The *Peppol eDelivery Agreement* which authorises the Peppol AP Provider to provide Peppol AP services in the Enhanced Peppol eDelivery network;
+* The *Peppol Authority Agreement* which gives a Peppol Authority responsibility for the implementation and use of Peppol Payment within its geographical or industrial juristictionfootnote:[DFØ acts as a Peppol Authority within the country of Norway, and has furthermore been assigned as Peppol Authority for the payment business domain.] domain;
+* The *Peppol eDelivery Agreement* which authorises the Peppol AP Provider to provide Peppol AP services in Peppol Payment;
 
-IMPORTANT: A Peppol AP Provider offering services for transport of ISO 20022-based financial messages in the Enhanced Peppol eDelivery network shall have a Peppol eDelivery Agreement  signed with the appropriate Peppol Authorityfootnote:[DFØ acts as a Peppol Authority within the country of Norway, and has furthermore been assigned as Peppol Authority for the payment business domain.].
+IMPORTANT: A Peppol AP Provider offering services for transport of ISO 20022-based financial messages in Peppol Payment shall have a Peppol eDelivery Agreement  signed with the appropriate Peppol Authorityfootnote:[DFØ acts as a Peppol Authority within the country of Norway, and has furthermore been assigned as Peppol Authority for the payment business domain.].
 
-IMPORTANT: The Peppol AP shall be verified and certified as conferment to the specifications of the Enhanced Peppol eDelivery network by the Peppol Authority with whom the service provider has an agreement before they will be enrolled with a production certificate
+IMPORTANT: The Peppol AP shall be verified and certified as conformant to the specifications of Peppol Payment by the Peppol Authority with whom the service provider has an agreement before they will be enrolled with a production certificate
 
 
 = Use cases
@@ -1061,7 +1227,7 @@ As an example, the business entity initiating a payment transaction may operate 
 
 * have its own internal accounting staff operating,
 * its own installation of an ERP solution, and
-* operating its own Peppol AP service connected to the Enhanced Peppol eDelivery network.
+* operating its own Peppol AP service connected to Peppol Payment.
 
 In such a scenario, there is a very clear and direct line of communication between the business entity and his bank where the business entity has full operational control for all aspects of the process.
 
@@ -1101,7 +1267,7 @@ The following sub-sections describes some common use-cases and how they affect t
 
 In this use case a business entity is using an internal accounting function/department to process its accounting, including all its payments.
 
-The business entity has a business agreement with its bank for use of ISO 20022-based financial messages for straight through processing. It also has an agreement with a Peppol AP provider (AP1) giving access to the Enhanced Peppol eDelivery network.
+The business entity has a business agreement with its bank for use of ISO 20022-based financial messages for straight through processing. It also has an agreement with a Peppol AP provider (AP1) giving access to Peppol Payment.
 
 The registrations needed in a Peppol SMP and the CertPub Publisher to support this use case are:
 
@@ -1109,7 +1275,7 @@ The registrations needed in a Peppol SMP and the CertPub Publisher to support th
 .Registration in ELMA for the “Using an internal accounting function” use case.
 |===
 | Actor name
-| PPID
+| Participant identifier
 | Business process
 | Business document type
 | Peppol AP
@@ -1138,7 +1304,7 @@ The registrations needed in a Peppol SMP and the CertPub Publisher to support th
 .Registration in CertPub Publisher for the “Using an internal accounting function” use case.
 |===
 | Actor name
-| PPID
+| Participant identifier
 | Business process
 | Business certificate
 
@@ -1165,7 +1331,7 @@ In this use case a business entity is using an internal accounting function/depa
 
 Also in this case, the business entity need to have a business agreement with its bank for use of ISO 20022-based financial messages. The Bank Agreement also need to make it clear that final approval of the payment transaction takes place in the internet banking system.
 
-The business entity will also have an agreement with a Peppol AP provider (AP1) giving access to the Enhanced Peppol eDelivery network.
+The business entity will also have an agreement with a Peppol AP provider (AP1) giving access to Peppol Payment.
 
 The registrations needed in a Peppol SMP and a CertPub Publisher to support this use case are the same as for the previous use case.
 
