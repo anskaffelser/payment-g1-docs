@@ -1,6 +1,6 @@
 = Security requirements for secure file transactions
 Bits AS
-0.94
+v0.95
 :doctype: book
 :icons: font
 :toc: left
@@ -15,7 +15,7 @@ Bits AS
 
 The Norwegian banks are in the process of implementing ISO 20022-based messages for handling of payments, such as payment instructions from customers or notifications sent to customers. This development implies an introduction of ISO 20022-based messages in the bank-customer interface and a gradual phase-out of the currently established formats. As part of this implementation there have also been a growing recognition for improvements to the communication infrastructures used. It is recognized that any future communication infrastructure used in the bank-customer interface need to build upon infrastructures and standards commonly accepted in the market and provide the technical and legal security required for this type of business transactions.
 
-The PEPPOL eDelivery network is widely used for exchange of invoices and credit notes in EHF and PEPPOL BIS formats in the Norwegian market. It is also used for exchange of product catalogues and orders in the same formats. A clear majority of the public sector, most banks and more than 65.000 private sector entities can receive documents through the network, and in 2016 more than 35 million invoices was exchanged. More than 50 service providers offer connectivity to the PEPPOL eDelivery network through access points, and more than 60 service providers offer solutions to issue or receive EHF or PEPPOL BIS business documents. From 2017, an enhanced version of the PEPPOL eDelivery network will be used for submission of tenders in public procurement.
+The Peppol eDelivery network is widely used for exchange of invoices and credit notes in EHF and Peppol BIS formats in the Norwegian market. It is also used for exchange of product catalogues and orders in the same formats. A clear majority of the public sector, most banks and more than 65.000 private sector entities can receive documents through the network, and in 2016 more than 35 million invoices was exchanged. More than 50 service providers offer connectivity to the Peppol eDelivery network through access points, and more than 60 service providers offer solutions to issue or receive EHF or Peppol BIS business documents. From 2017, an enhanced version of the Peppol eDelivery network will be used for submission of tenders in public procurement.
 
 Both banks and ERP vendors, as well as their customers, have a need for one common solution for transport of ISO 20022-based messages. By using a common eDelivery solution for handling ISO 20022-based messages banks, ERP vendors and their customers need only to connect to the infrastructure once to serve the entire market.
 
@@ -28,14 +28,14 @@ This document will have to be revised annually or if there are major changes, su
 
 === Available software
 
-For easy adaption, software may be downloaded from https://www.github.com/difi.
+For easy adaption, software may be downloaded from https://github.com/anskaffelser.
 Github contains a library for formatting data and crypto based security functions, as well as access point software.
 
 
 == Document Information
 
 
-=== Dokumenthistorikk
+=== Change history
 
 [cols="1,3,1,1", options="header"]
 |===
@@ -46,55 +46,55 @@ Github contains a library for formatting data and crypto based security function
 
 | 0.2
 | Initial draft doc
-| 27-04-2017
+| 2017-04-27
 | N. Lailey
 
 | 0.2.1
 | Accommodated comments from R. Landin about key exchange
-| 08-05-2017
+| 2017-05-08
 | R. Hagen
 
 | 0.3
 | New chapter 4.8 Numbering adjusted throughout. New req 4.1.4, 4.1.5 and 4.7.8. Adjustment according to meeting 3 of the task force. 4..3.2 added
-| 10-05.2017
+|  2017-05-10
 | N. Lailey
 
 | 0.6
 | Re-written after meeting of task force 23.05
-| 24.05.2017
+| 2017-05-24
 | N. Lailey
 
 | 0.6b
 | Adjusted following comments from task force
-| 09.06.2017
+| 2017-06-09
 | N. Lailey
 
 | 0.7
 | 5.1.12 adjusted
-| 12.06.2017
+| 2017-06-12
 | N. Lailey
 
 | 0.7b
 | Typo corrected SPDH definition +
 Changes after meeting 08.09.2017
-| 08.09.2017
+| 2017-09-08
 | N. Lailey
 
 | 0.9
-| References to PEPPOL removed in order to make more generic document.
+| References to Peppol removed in order to make more generic document.
 Rc4B response code list revised after discussions with difi
-| 19.09.2017
+| 2017-09-19
 | N. Lailey
 
 | 0.91
 | Rc4bcodes 001 and 001 changed after comments +
 Annex 2 added
-| 20.09.2017
+| 2017-09-20
 | N. Lailey
 
 | 0.91b
 | Non-material changes in formating when switching to Asciidoctor.
-| 13.10.2017
+| 2017-10-13
 | E. K. Bergheim
 
 | 0.92
@@ -105,14 +105,14 @@ a|
 
 Additional changes based on review are documented as a link:attachments/review-2021q1.pdf[separat document].
 
-| 15.02.2021
+| 2021-02-15
 | E. K. Bergheim
 
 | 0.93
 a|
 * Rewriting 6.1 and 6.2
 
-| 15.05.2021
+| 2021-05-15
 | A. Havsberg
 
 
@@ -122,8 +122,19 @@ a|
 * Updated 2.5
 * Updated references (5.1.3, 5.1.17, 5.2.3)
 * Adding text on GCM usage in 6.2
-| 27.08.2021
+| 2021-08-27
 | E. K. Bergheim
+
+| 0.95
+a|
+* "BCP" replaced by "CertPub Publisher"; "CertPub Locator" added to terms.
+* "PEPPOL" changed to "Peppol" and "ASIC" to "ASiC".
+* Dates in the change history changed to ISO 8601 format.
+* Updated references and links (GitHub, Rulebook, ISO 8601, CertPub).
+* "Latest version" section removed.
+* Typos corrected.
+| 2027-05-18
+| Siw M. Meckelborg
 
 |===
 
@@ -136,15 +147,16 @@ a|
 | Title
 
 | Rulebook
-| Enhanced PEPPOL eDelivery as communication infrastructure for financial messages in ISO 20022
+|link:https://anskaffelser.dev/payment/g1/docs/current/rulebook/[Peppol Payment as communication infrastructure for financial messages in ISO 20022]
+
 | Requirements for trust anchors
 | Interoperable trust anchors - Requirements Bits
 
 | ISO 8601
-| Data elements and interchange formats – Information interchange – Representation of dates and times
+| link:https://www.iso.org/iso-8601-date-and-time-format.html[Data elements and interchange formats – Information interchange – Representation of dates and times]
 
-| Description of BCP
-| Difi Certificate services. Specification for certificate services
+| Description of CertPub
+| link:https://certpub.com/[Specification for CertPub certificate services]
 |===
 
 
@@ -164,17 +176,21 @@ a|
 | Trust Anchor
 | An approved provider of a PKI based trust services for certification and dissemination of public keys .
 
-| BCP
-| Business Certificate Publisher. Public key database for interexchange of certificates.
+| CertPub Publisher
+| Public key database for interexchange of certificates.
+(Referenced as BCP in earlier versions of this document)
+
+| CertPub Locator
+| Centralised discovery service that identifies which CertPub Publisher holds the certificates for a given Peppol Participant.
 
 | Access Point
 | Node responsible for access to the transport infrastructure
 
 | Corner 2 (C2)
-| PEPPOL sending node
+| Peppol sending node
 
 | Corner 3 (C3)
-| PEPPOL receiving node
+| Peppol receiving node
 
 | Approved CA
 | Trusted Certificate Authority which have been deemed to meet the criteria set out by Interoperable trust anchors - Requirements Bits
@@ -197,7 +213,7 @@ a|
 | ASiC
 | Associated Signature Containers
 
-| PEPPOL
+| Peppol
 | Pan-European Public Procurement Online
 
 | SBDH
@@ -242,13 +258,11 @@ a|
 | This requirement is relevant on the condition that another factor is present. “if…., then…)
 
 | Deprecated - D
-| This requirement is deprevated
+| This requirement is deprecated
 |===
 
-
-=== Latest version
-
-The most recent version of this document may be obtained by contacting post@bits.no
+//=== Latest version
+//The most recent version of this document may be obtained by contacting post@bits.no
 
 
 === Purpose
@@ -287,7 +301,9 @@ Please see the timeline expressed in the relevant part.
 | Requirement
 
 | 000
-| Not in use (All OK. Received, decrypted, legible header/metadata)
+a| *Not in use*
+
+(All OK. Received, decrypted, legible header/metadata)
 
 | 001
 | Signature Validation error inner ASiC
@@ -417,11 +433,11 @@ The chapters below set out security requirements for participants
 
 | 5.2.2
 | M
-| C1 must have obtained a public key for C4 from BCP. This key shall be used for key encipherment of a session key that shall encrypt the outer ASIC.
+| C1 must have obtained a public key for C4 from CertPub Publisher. This key shall be used for key encipherment of a session key that shall encrypt the outer ASiC.
 
 | 5.2.3
 | M
-| C1 must sign inner and outer ASIC container using the same Private Key (see 5.2.1) based on business certificate issued by a qualified trust anchor.
+| C1 must sign inner and outer ASiC container using the same Private Key (see 5.2.1) based on business certificate issued by a qualified trust anchor.
 
 | 5.2.4
 | M
@@ -429,11 +445,11 @@ The chapters below set out security requirements for participants
 
 | 5.2.5
 | O
-| The sender may elect to send one or more business level signatures in the inner ASIC container
+| The sender may elect to send one or more business level signatures in the inner ASiC container
 
 | 5.2.6
 | C
-| If sender provides business signatures in addition to the sign 1 in the inner ASIC, the business signatures are considered to be content (Data Objects).  Signature 1 signs both the payload and the business signatures of the payload. 
+| If sender provides business signatures in addition to the sign 1 in the inner ASiC, the business signatures are considered to be content (Data Objects).  Signature 1 signs both the payload and the business signatures of the payload.
 
 | 5.2.7
 | M
@@ -478,7 +494,7 @@ The chapters below set out security requirements for participants
 
 | 5.3.3
 | O
-| For an optional Sign 2 on the inner ASIC (see req 4.2.5), the sender and receiver may bilaterally agree upon use of trust service and trust anchor
+| For an optional Sign 2 on the inner ASiC (see req 4.2.5), the sender and receiver may bilaterally agree upon use of trust service and trust anchor
 
 | 5.3.4
 | M
@@ -486,12 +502,12 @@ The chapters below set out security requirements for participants
 
 | 5.3.5
 | M
-| Trust anchors must offer a validation service for use by the BCP for validation of certificated once per 24 hours
+| Trust anchors must offer a validation service for use by the CertPub Publisher for validation of certificated once per 24 hours
 |===
 
-=== Requirements to BCP
+=== Requirements to CertPub Publisher
 
-BCP is a shared certificate server for storage of public certificates. It will store public certificates from participants who may assume the role of C4, and as such receive encrypted files, and make the relevant public certificates available to C1 participants as required. Certificates will then have to be validated with trust anchor service provider.
+The CertPub Publisher is a shared certificate server for storage of public certificates. It will store public certificates from participants who may assume the role of C4, and as such receive encrypted files, and make the relevant public certificates available to C1 participants as required. Certificates will then have to be validated with trust anchor service provider.
 
 [cols="1,1,6", options="header"]
 |===
@@ -501,23 +517,23 @@ BCP is a shared certificate server for storage of public certificates. It will s
 
 | 5.4.1
 | M
-| BCP shall store public certificates from C1 and C4, and make them available to C1 and C4 upon request.
+| CertPub Publisher shall store public certificates from C1 and C4, and make them available to C1 and C4 upon request.
 
 | 5.4.2
 | M
-| All access to BCP must be logged and logs stored for a minimum period of 3 months.
+| All access to CertPub Publisher must be logged and logs stored for a minimum period of 3 months.
 
 | 5.4.3
 | M
-| BCP shall only accept certificates from a trusted (approved) CA
+| CertPub Publisher shall only accept certificates from a trusted (approved) CA
 
 | 5.4.4
 | M
-| BCP must offer high levels of availability (close to 100% availability)
+| CertPub Publisher must offer high levels of availability (close to 100% availability)
 
 | 5.4.5
 | M
-| BCP shall validate all certificates at least once per 24 hours
+| CertPub Publisher shall validate all certificates at least once per 24 hours
 
 | 5.4.6
 | M
@@ -575,7 +591,7 @@ Service providers providing Corner 2 or Corner 3 services must implement securit
 
 | 5.8.3
 | M
-| C4 must register a valid public encryption key with the BCP
+| C4 must register a valid public encryption key with the CertPub Publisher
 
 | 5.8.4
 | C

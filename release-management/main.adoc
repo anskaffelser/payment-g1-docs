@@ -1,6 +1,6 @@
 = Release Management
-Agency of Public Management and eGovernment (Difi)
-v1.0.0
+The Norwegian Agency for Public and Financial Management (DFØ)
+v1.0.1
 :description: Description of release management of documents related to transmission of payment messages.
 :doctype: book
 :icons: font
@@ -34,15 +34,34 @@ v1.0.0
 |===
 
 
+=== Version 1.0.1
+
+[cols="1,6,1", options="header"]
+|===
+| Issue
+| Description
+| Severity
+
+| _None_
+a|
+* References to Difi updated to DFØ.
+* Publication channel changed from VEFA to anskaffelser.dev.
+* "PEPPOL/OpenPEPPOL" changed to "Peppol/OpenPeppol".
+* Spelling and grammar corrected.
+| Patch
+|===
+
+
 == Contributors
 
 * Erlend Klakegg Bergheim, Agency of Public Management and eGovernment
 * Olav Astad Kristiansen, Agency of Public Management and eGovernment
+* Siw M. Meckelborg
 
 
 = Scope
 
-This document descibes the process for release management of documents related to transmission of payment messages.
+This document describes the process for release management of documents related to transmission of payment messages.
 
 Documents part of this release management:
 
@@ -53,21 +72,19 @@ Documents part of this release management:
 * Requirements for Access Points
 * Rulebook
 * Security requirements for secure file transactions
-* Use of (enhanced) PEPPOL eDelivery network for exchange of ISO 20022-based payment messages
+* Use of (enhanced) Peppol eDelivery network for exchange of ISO 20022-based payment messages
 
-Release management of documents, specifications, etc. provided by OpenPEPPOL referenced from above documents is handled by OpenPEPPOL and is out of scope for this document.
-
-Release management of documents, specifications, etc. provided by Agency of Public Management and eGovernment (Difi) referenced from above documents is handled by Difi and is out of scope for this document.
+Release management of documents, specifications, etc. provided by OpenPeppol referenced from above documents is handled by OpenPeppol and is out of scope for this document.
 
 
-= Responsibilites
+= Responsibilities
 
 Bits:
 
-* Acting as pricipal owner of all documents.
-* Coordinating dialog on behalf of the banks with regard to new releases.
+* Acting as principal owner of all documents.
+* Coordinating dialogue on behalf of the banks with regard to new releases.
 
-Agency of Public Management and eGovernment:
+The Norwegian Agency for Public and Financial Management (DFØ):
 
 * Publishing and maintaining all documents.
 * Coordination of releases.
@@ -83,20 +100,20 @@ Documents related to transmission of payment messages are versioned heavily insp
 Description of changes part of patch releases:
 
 * *Textual clarifications* +
-Improvment of documents to ensure equal understanding of content.
+Improvement of documents to ensure equal understanding of content.
 
 * *Updating code lists* +
 Adding new codes and removing codes already phased out.
 
-Updates do patch versions are mandatory as of publication date unless otherwise stated.
+Updates to patch versions are mandatory as of publication date unless otherwise stated.
 
 
 == Minor versions
 
-In addition to changes part of patch versions, this changes may be part of minor releases:
+In addition to changes part of patch versions, these changes may be part of minor releases:
 
 * *Adding and removing support for new algorithms* +
-Adding new algorithms to be suppored and removing algorithms aldready phased out.
+Adding new algorithms to be supported and removing algorithms already phased out.
 
 * *New requirements* +
 Adding support for new requirements and new features.
@@ -106,7 +123,7 @@ Each change triggering minor version will have a defined period of phase-in and 
 
 == Major versions
 
-New major versions are exptected to contain breaking changes.
+New major versions are expected to contain breaking changes.
 Publication of major versions contains a pre-defined date when then version is mandatory in addition to period for phase-in of the new version and phase-out of previous major version.
 
 
@@ -169,12 +186,12 @@ Notification may contain minor changes (extending amount of days) to the release
 
 Active use of periods of phase-in and phase-out are used to handle changes without having to create a major versions.
 
-Implemententation of changes is done by the individual implementer.
+Implementation of changes is done by the individual implementer.
 Implementations must be updated according to updated documents within the communicated timeframe.
 
 
 = Publication
 
-* All notifications are published on link:https://vefa.difi.no/[VEFA] as announcements (RSS supported).
-* All updated documents are made available on link:https://vefa.difi.no[VEFA] side by side current versions during review. Previous versions are removed from the portal when new versions are released.
-* Aggredated release note is provided as part of each release.
+* All notifications are published on link:https://anskaffelser.dev/payment/g1/announcement/[anskaffelser.dev] as announcements (RSS supported).
+* All updated documents are made available on link:https://anskaffelser.dev/payment/[anskaffelser.dev/payment] side by side current versions during review. Previous versions are removed from the portal when new versions are released.
+* Aggregated release note is provided as part of each release.

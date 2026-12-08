@@ -1,6 +1,6 @@
 = Vocabulary
-Agency of Public Management and eGovernment (Difi)
-:description: Shared vocabulary used in the project run by Difi.
+The Norwegian Agency for Public and Financial Management (DFØ)
+:description: Shared vocabulary used in the project run by DFØ.
 :doctype: book
 :icons: font
 :toc: left
@@ -11,6 +11,22 @@ Agency of Public Management and eGovernment (Difi)
 {description}
 
 :leveloffset: +1
+
+= Change history
+
+[cols="1,4,1", options="header"]
+|===
+| Date
+| Description
+| Author
+
+| 2027-05-18
+a|
+* Difi updated to DFØ; "PEPPOL" changed to "Peppol".
+* "Enhanced PEPPOL eDelivery Network" renamed to "Peppol Payment".
+* Broken link syntax fixed; ELMA link updated to docs.digdir.no.
+| Siw M. Meckelborg
+|===
 
 include::concepts.adoc[]
 

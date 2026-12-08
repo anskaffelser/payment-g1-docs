@@ -4,11 +4,11 @@
 == Bank [[role-bank]]
 
 
-== PEPPOL Authority (PA) [[role-pa]]
+== Peppol Authority (PA) [[role-pa]]
 
-_Norwegian: PEPPOL-myndighet_
+_Norwegian: Peppol-myndighet_
 
-Responsible for OpenPEPPOL in their geographical area. Is responsible for approving and monitoring Access Points.
+Responsible for OpenPeppol in their geographical area. Is responsible for approving and monitoring Access Points.
 
 
 == Receiver (C4) [[role-c4]]

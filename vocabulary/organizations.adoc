@@ -13,9 +13,9 @@ Links:
 link::http://www.etsi.org/[Homepage]
 
 
-== OpenPEPPOL AISBL [[org-openpeppol]]
+== OpenPeppol AISBL [[org-openpeppol]]
 
-Operationalization of the original PEPPOL (Pan-European Public Procurement Online) pilot project funded by European Commision in the period 2008-2012. OpenPEPPOL is today a non-profit international association under Belgian law (AISBL),
+Operationalization of the original Peppol (Pan-European Public Procurement Online) pilot project funded by European Commission in the period 2008-2012. OpenPeppol is today a non-profit international association under Belgian law (AISBL),
 
 Links:
 link:http://peppol.eu/[Homepage]

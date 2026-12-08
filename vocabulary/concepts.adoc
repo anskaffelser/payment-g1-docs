@@ -25,33 +25,33 @@ _Norwegian: Firehjørnersmodellen_
 
 image::images\4cm.png[]
 
-== Enhanced PEPPOL eDelivery Network [[concept-enhanced-peppol]]
+== Peppol Payment [[concept-peppol-payment]]
 
-This is an evolution of the standard PEPPOL eDelivery Network that has strengthened secutity requirements.
+This is an evolution of the standard Peppol eDelivery Network that has strengthened security requirements.(Earlier called "Enhanced Peppol eDelivery Network")
 
-== PEPPOL Membership [[concept-peppol-membership]]
+== Peppol Membership [[concept-peppol-membership]]
 
-_Norwegian: PEPPOL-medlemsskap_
+_Norwegian: Peppol-medlemsskap_
 
 Links:
 link:http://www.peppol.eu/about_peppol/copy_of_how-to-join[Membership information]
 
 
-== PEPPOL Network [[concept-peppol-network]]
+== Peppol Network [[concept-peppol-network]]
 
-_Norwegian: PEPPOL-nettverket_
+_Norwegian: Peppol-nettverket_
 
-Referencing the virtual network containing link:#service-ap[access points], link:#teck-smp[SMPs] and link:#tech-sml[SML] authenticated with the link:#role-peppol-pki[PEPPOL PKI].
-
-
-== PEPPOL Participant [[concept-peppl-participant]]
+Referencing the virtual network containing link:#service-ap[access points], link:#teck-smp[SMPs] and link:#tech-sml[SML] authenticated with the link:#role-peppol-pki[Peppol PKI].
 
 
-== PEPPOL PKI [[role-peppol-pki]]
+== Peppol Participant [[concept-peppol-participant]]
 
-This is the link:#concept-pki[PKI] used to authenticate link:#service-ap[access points], link:#tech-smp[SMPs] and link:#tech-sml[SML] part of link:#concept-peppol-network[PEPPOL Network].
 
-link:#org-openpeppol[OpenPEPPOL] has contracted a link:#concept-ca[certificate authority] to provide certificates part of PEPPOL PKI.
+== Peppol PKI [[role-peppol-pki]]
+
+This is the link:#concept-pki[PKI] used to authenticate link:#service-ap[access points], link:#tech-smp[SMPs] and link:#tech-sml[SML] part of link:#concept-peppol-network[Peppol Network].
+
+link:#org-openpeppol[OpenPeppol] has contracted a link:#concept-ca[certificate authority] to provide certificates part of Peppol PKI.
 
 
 == Process [[concept-process]]
